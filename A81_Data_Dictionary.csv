@@ -1,0 +1,14 @@
+Field,Meaning
+trial_id,Trial identifier T01-T20
+condition,normal or poor (five poor-condition trials)
+expected_command,Expected action: play/search/stop
+reference_spoken_words,Script to read aloud; actual spoken words must be documented
+actual_transcription,"Output from real recorded audio, not typed substitute"
+recognized_intent,Parsed action derived from transcription
+requested_query,Extracted search terms
+search_success,Human-confirmed appropriate search result
+playback_success,Human-confirmed video actually played after user click
+overall_success,1 only if spoken command produces the expected result; 0 otherwise
+failure_stage,ASR / intent / search / playback / none / other
+evidence_notes,What happened; how verified
+audio_filename,Name of the saved recording
